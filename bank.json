@@ -1,0 +1,2863 @@
+{
+  "MESA": {
+    "asociaciones": [
+      {
+        "pista": "escritorio",
+        "pct": 90
+      },
+      {
+        "pista": "pupitre",
+        "pct": 90
+      },
+      {
+        "pista": "mesilla",
+        "pct": 90
+      },
+      {
+        "pista": "comedor",
+        "pct": 85
+      },
+      {
+        "pista": "mesón",
+        "pct": 85
+      },
+      {
+        "pista": "consola",
+        "pct": 80
+      },
+      {
+        "pista": "mueble",
+        "pct": 70
+      },
+      {
+        "pista": "la Última Cena",
+        "pct": 70
+      },
+      {
+        "pista": "cuatro patas",
+        "pct": 65
+      },
+      {
+        "pista": "mantel",
+        "pct": 65
+      },
+      {
+        "pista": "comer",
+        "pct": 65
+      },
+      {
+        "pista": "madera",
+        "pct": 60
+      },
+      {
+        "pista": "silla",
+        "pct": 60
+      },
+      {
+        "pista": "tabla",
+        "pct": 55
+      },
+      {
+        "pista": "cocina",
+        "pct": 55
+      },
+      {
+        "pista": "cena",
+        "pct": 55
+      },
+      {
+        "pista": "reunión",
+        "pct": 55
+      },
+      {
+        "pista": "cuadrada",
+        "pct": 50
+      },
+      {
+        "pista": "redonda",
+        "pct": 50
+      },
+      {
+        "pista": "oficina",
+        "pct": 50
+      },
+      {
+        "pista": "inmóvil",
+        "pct": 40
+      }
+    ],
+    "bloqueadas": [
+      "table"
+    ]
+  },
+  "ARMÓNICA": {
+    "asociaciones": [
+      {
+        "pista": "órgano de boca",
+        "pct": 95
+      },
+      {
+        "pista": "blues",
+        "pct": 85
+      },
+      {
+        "pista": "Bob Dylan",
+        "pct": 80
+      },
+      {
+        "pista": "lengüetas",
+        "pct": 75
+      },
+      {
+        "pista": "instrumento",
+        "pct": 70
+      },
+      {
+        "pista": "soplar",
+        "pct": 65
+      },
+      {
+        "pista": "boca",
+        "pct": 60
+      },
+      {
+        "pista": "viento",
+        "pct": 55
+      },
+      {
+        "pista": "rock",
+        "pct": 55
+      },
+      {
+        "pista": "country",
+        "pct": 50
+      },
+      {
+        "pista": "metal",
+        "pct": 50
+      },
+      {
+        "pista": "manos",
+        "pct": 50
+      },
+      {
+        "pista": "bolsillo",
+        "pct": 45
+      },
+      {
+        "pista": "pequeño",
+        "pct": 45
+      }
+    ],
+    "bloqueadas": [
+      "harmonica"
+    ]
+  },
+  "SEPIA": {
+    "asociaciones": [
+      {
+        "pista": "cefalópodo",
+        "pct": 90
+      },
+      {
+        "pista": "foto antigua",
+        "pct": 90
+      },
+      {
+        "pista": "molusco",
+        "pct": 85
+      },
+      {
+        "pista": "calamar",
+        "pct": 80
+      },
+      {
+        "pista": "tinta",
+        "pct": 75
+      },
+      {
+        "pista": "filtro",
+        "pct": 75
+      },
+      {
+        "pista": "tentáculos",
+        "pct": 75
+      },
+      {
+        "pista": "marrón",
+        "pct": 70
+      },
+      {
+        "pista": "retrato",
+        "pct": 70
+      },
+      {
+        "pista": "álbum de fotos",
+        "pct": 65
+      },
+      {
+        "pista": "cámara análoga",
+        "pct": 65
+      },
+      {
+        "pista": "dibujo",
+        "pct": 60
+      },
+      {
+        "pista": "cálido",
+        "pct": 55
+      },
+      {
+        "pista": "viejo",
+        "pct": 55
+      },
+      {
+        "pista": "otoño",
+        "pct": 45
+      }
+    ],
+    "bloqueadas": [
+      "cuttlefish",
+      "sepia"
+    ]
+  },
+  "CIRUELA": {
+    "asociaciones": [
+      {
+        "pista": "fruta de hueso",
+        "pct": 85
+      },
+      {
+        "pista": "ciruelo",
+        "pct": 85
+      },
+      {
+        "pista": "pasa",
+        "pct": 80
+      },
+      {
+        "pista": "durazno",
+        "pct": 75
+      },
+      {
+        "pista": "fruta",
+        "pct": 70
+      },
+      {
+        "pista": "chabacano",
+        "pct": 70
+      },
+      {
+        "pista": "hueso",
+        "pct": 70
+      },
+      {
+        "pista": "morada",
+        "pct": 65
+      },
+      {
+        "pista": "mermelada",
+        "pct": 60
+      },
+      {
+        "pista": "dulce",
+        "pct": 55
+      },
+      {
+        "pista": "ponche",
+        "pct": 55
+      },
+      {
+        "pista": "árbol",
+        "pct": 50
+      },
+      {
+        "pista": "roja",
+        "pct": 50
+      },
+      {
+        "pista": "jugosa",
+        "pct": 55
+      },
+      {
+        "pista": "redonda",
+        "pct": 45
+      },
+      {
+        "pista": "verano",
+        "pct": 45
+      },
+      {
+        "pista": "pequeña",
+        "pct": 45
+      }
+    ],
+    "bloqueadas": [
+      "plum",
+      "ciruela pasa"
+    ]
+  },
+  "VOLCÁN": {
+    "asociaciones": [
+      {
+        "pista": "Montaña del Destino",
+        "pct": 95
+      },
+      {
+        "pista": "Popocatépetl",
+        "pct": 90
+      },
+      {
+        "pista": "erupción",
+        "pct": 85
+      },
+      {
+        "pista": "lava",
+        "pct": 85
+      },
+      {
+        "pista": "cráter",
+        "pct": 85
+      },
+      {
+        "pista": "Vesubio",
+        "pct": 85
+      },
+      {
+        "pista": "Etna",
+        "pct": 85
+      },
+      {
+        "pista": "magma",
+        "pct": 80
+      },
+      {
+        "pista": "Krakatoa",
+        "pct": 80
+      },
+      {
+        "pista": "ceniza",
+        "pct": 75
+      },
+      {
+        "pista": "Pompeya",
+        "pct": 75
+      },
+      {
+        "pista": "anillo único",
+        "pct": 70
+      },
+      {
+        "pista": "cono",
+        "pct": 70
+      },
+      {
+        "pista": "Mordor",
+        "pct": 65
+      },
+      {
+        "pista": "explosión",
+        "pct": 65
+      },
+      {
+        "pista": "fuego",
+        "pct": 60
+      },
+      {
+        "pista": "montaña",
+        "pct": 55
+      },
+      {
+        "pista": "humo",
+        "pct": 55
+      },
+      {
+        "pista": "geología",
+        "pct": 55
+      },
+      {
+        "pista": "anillo",
+        "pct": 50
+      },
+      {
+        "pista": "activo",
+        "pct": 50
+      },
+      {
+        "pista": "calor",
+        "pct": 50
+      },
+      {
+        "pista": "isla",
+        "pct": 45
+      },
+      {
+        "pista": "tierra",
+        "pct": 45
+      }
+    ],
+    "bloqueadas": [
+      "volcano"
+    ]
+  },
+  "BOTELLA": {
+    "asociaciones": [
+      {
+        "pista": "envase",
+        "pct": 85
+      },
+      {
+        "pista": "corcho",
+        "pct": 75
+      },
+      {
+        "pista": "vidrio",
+        "pct": 70
+      },
+      {
+        "pista": "tapa",
+        "pct": 70
+      },
+      {
+        "pista": "vino",
+        "pct": 70
+      },
+      {
+        "pista": "etiqueta",
+        "pct": 65
+      },
+      {
+        "pista": "cuello",
+        "pct": 65
+      },
+      {
+        "pista": "cerveza",
+        "pct": 65
+      },
+      {
+        "pista": "refresco",
+        "pct": 65
+      },
+      {
+        "pista": "mensaje en una botella",
+        "pct": 60
+      },
+      {
+        "pista": "líquido",
+        "pct": 60
+      },
+      {
+        "pista": "agua",
+        "pct": 60
+      },
+      {
+        "pista": "plástico",
+        "pct": 60
+      },
+      {
+        "pista": "litro",
+        "pct": 55
+      },
+      {
+        "pista": "reciclaje",
+        "pct": 55
+      },
+      {
+        "pista": "fondo",
+        "pct": 50
+      },
+      {
+        "pista": "genio",
+        "pct": 50
+      },
+      {
+        "pista": "mesa",
+        "pct": 50
+      },
+      {
+        "pista": "verde",
+        "pct": 45
+      },
+      {
+        "pista": "barco",
+        "pct": 45
+      },
+      {
+        "pista": "cocina",
+        "pct": 45
+      }
+    ],
+    "bloqueadas": [
+      "bottle"
+    ]
+  },
+  "ÁRBOL": {
+    "asociaciones": [
+      {
+        "pista": "roble",
+        "pct": 85
+      },
+      {
+        "pista": "pino",
+        "pct": 85
+      },
+      {
+        "pista": "encino",
+        "pct": 85
+      },
+      {
+        "pista": "tronco",
+        "pct": 80
+      },
+      {
+        "pista": "ramas",
+        "pct": 75
+      },
+      {
+        "pista": "hojas",
+        "pct": 75
+      },
+      {
+        "pista": "raíces",
+        "pct": 75
+      },
+      {
+        "pista": "árbol genealógico",
+        "pct": 70
+      },
+      {
+        "pista": "copa",
+        "pct": 65
+      },
+      {
+        "pista": "sombra",
+        "pct": 65
+      },
+      {
+        "pista": "bosque",
+        "pct": 65
+      },
+      {
+        "pista": "madera",
+        "pct": 60
+      },
+      {
+        "pista": "oxígeno",
+        "pct": 60
+      },
+      {
+        "pista": "nido",
+        "pct": 60
+      },
+      {
+        "pista": "verde",
+        "pct": 55
+      },
+      {
+        "pista": "papel",
+        "pct": 55
+      },
+      {
+        "pista": "trepar",
+        "pct": 55
+      },
+      {
+        "pista": "Navidad",
+        "pct": 55
+      },
+      {
+        "pista": "fruta",
+        "pct": 55
+      },
+      {
+        "pista": "otoño",
+        "pct": 50
+      },
+      {
+        "pista": "parque",
+        "pct": 50
+      },
+      {
+        "pista": "alto",
+        "pct": 50
+      },
+      {
+        "pista": "viejo",
+        "pct": 45
+      },
+      {
+        "pista": "calle",
+        "pct": 45
+      }
+    ],
+    "bloqueadas": [
+      "tree"
+    ]
+  },
+  "CARRO": {
+    "asociaciones": [
+      {
+        "pista": "coche",
+        "pct": 95
+      },
+      {
+        "pista": "auto",
+        "pct": 90
+      },
+      {
+        "pista": "automóvil",
+        "pct": 90
+      },
+      {
+        "pista": "vehículo",
+        "pct": 85
+      },
+      {
+        "pista": "vocho",
+        "pct": 80
+      },
+      {
+        "pista": "carruaje",
+        "pct": 75
+      },
+      {
+        "pista": "motor",
+        "pct": 75
+      },
+      {
+        "pista": "llantas",
+        "pct": 75
+      },
+      {
+        "pista": "volante",
+        "pct": 75
+      },
+      {
+        "pista": "ruedas",
+        "pct": 70
+      },
+      {
+        "pista": "manejar",
+        "pct": 70
+      },
+      {
+        "pista": "Tsuru",
+        "pct": 70
+      },
+      {
+        "pista": "carrito",
+        "pct": 60
+      },
+      {
+        "pista": "gasolina",
+        "pct": 60
+      },
+      {
+        "pista": "placa",
+        "pct": 60
+      },
+      {
+        "pista": "asiento",
+        "pct": 60
+      },
+      {
+        "pista": "claxon",
+        "pct": 60
+      },
+      {
+        "pista": "carretera",
+        "pct": 55
+      },
+      {
+        "pista": "tráfico",
+        "pct": 55
+      },
+      {
+        "pista": "estacionamiento",
+        "pct": 55
+      },
+      {
+        "pista": "velocidad",
+        "pct": 55
+      },
+      {
+        "pista": "caballos",
+        "pct": 55
+      },
+      {
+        "pista": "puerta",
+        "pct": 55
+      },
+      {
+        "pista": "viaje",
+        "pct": 50
+      },
+      {
+        "pista": "ciudad",
+        "pct": 45
+      },
+      {
+        "pista": "rojo",
+        "pct": 40
+      }
+    ],
+    "bloqueadas": [
+      "car"
+    ]
+  },
+  "MONTAÑA": {
+    "asociaciones": [
+      {
+        "pista": "monte",
+        "pct": 90
+      },
+      {
+        "pista": "Everest",
+        "pct": 90
+      },
+      {
+        "pista": "sierra",
+        "pct": 85
+      },
+      {
+        "pista": "cordillera",
+        "pct": 85
+      },
+      {
+        "pista": "cima",
+        "pct": 80
+      },
+      {
+        "pista": "pico",
+        "pct": 80
+      },
+      {
+        "pista": "alpinismo",
+        "pct": 75
+      },
+      {
+        "pista": "escalar",
+        "pct": 70
+      },
+      {
+        "pista": "altura",
+        "pct": 65
+      },
+      {
+        "pista": "rocas",
+        "pct": 60
+      },
+      {
+        "pista": "senderismo",
+        "pct": 60
+      },
+      {
+        "pista": "cabra montés",
+        "pct": 60
+      },
+      {
+        "pista": "nieve",
+        "pct": 60
+      },
+      {
+        "pista": "valle",
+        "pct": 55
+      },
+      {
+        "pista": "nubes",
+        "pct": 55
+      },
+      {
+        "pista": "Mahoma",
+        "pct": 55
+      },
+      {
+        "pista": "Montaña del Destino",
+        "pct": 55
+      },
+      {
+        "pista": "frío",
+        "pct": 50
+      },
+      {
+        "pista": "eco",
+        "pct": 50
+      },
+      {
+        "pista": "paisaje",
+        "pct": 50
+      },
+      {
+        "pista": "grande",
+        "pct": 45
+      },
+      {
+        "pista": "verde",
+        "pct": 45
+      },
+      {
+        "pista": "río",
+        "pct": 45
+      },
+      {
+        "pista": "lejos",
+        "pct": 40
+      }
+    ],
+    "bloqueadas": [
+      "mountain"
+    ]
+  },
+  "CÉSPED": {
+    "asociaciones": [
+      {
+        "pista": "pasto",
+        "pct": 90
+      },
+      {
+        "pista": "grama",
+        "pct": 85
+      },
+      {
+        "pista": "jardín",
+        "pct": 75
+      },
+      {
+        "pista": "Wimbledon",
+        "pct": 65
+      },
+      {
+        "pista": "fútbol",
+        "pct": 60
+      },
+      {
+        "pista": "verde",
+        "pct": 60
+      },
+      {
+        "pista": "estadio",
+        "pct": 55
+      },
+      {
+        "pista": "cortar",
+        "pct": 55
+      },
+      {
+        "pista": "regar",
+        "pct": 55
+      },
+      {
+        "pista": "picnic",
+        "pct": 55
+      },
+      {
+        "pista": "tierra",
+        "pct": 50
+      },
+      {
+        "pista": "suave",
+        "pct": 50
+      },
+      {
+        "pista": "rocío",
+        "pct": 50
+      },
+      {
+        "pista": "parque",
+        "pct": 50
+      },
+      {
+        "pista": "olor",
+        "pct": 50
+      },
+      {
+        "pista": "pies descalzos",
+        "pct": 55
+      },
+      {
+        "pista": "hormigas",
+        "pct": 45
+      },
+      {
+        "pista": "primavera",
+        "pct": 45
+      },
+      {
+        "pista": "lluvia",
+        "pct": 45
+      },
+      {
+        "pista": "casa",
+        "pct": 40
+      }
+    ],
+    "bloqueadas": [
+      "grass",
+      "lawn"
+    ]
+  },
+  "PARAGUAS": {
+    "asociaciones": [
+      {
+        "pista": "sombrilla",
+        "pct": 85
+      },
+      {
+        "pista": "Mary Poppins",
+        "pct": 80
+      },
+      {
+        "pista": "lluvia",
+        "pct": 75
+      },
+      {
+        "pista": "varillas",
+        "pct": 65
+      },
+      {
+        "pista": "mango",
+        "pct": 60
+      },
+      {
+        "pista": "tormenta",
+        "pct": 60
+      },
+      {
+        "pista": "impermeable",
+        "pct": 60
+      },
+      {
+        "pista": "tela",
+        "pct": 55
+      },
+      {
+        "pista": "mojado",
+        "pct": 55
+      },
+      {
+        "pista": "abrir",
+        "pct": 50
+      },
+      {
+        "pista": "bastón",
+        "pct": 50
+      },
+      {
+        "pista": "sol",
+        "pct": 50
+      },
+      {
+        "pista": "viento",
+        "pct": 50
+      },
+      {
+        "pista": "olvido",
+        "pct": 45
+      },
+      {
+        "pista": "negro",
+        "pct": 45
+      },
+      {
+        "pista": "calle",
+        "pct": 40
+      }
+    ],
+    "bloqueadas": [
+      "umbrella"
+    ]
+  },
+  "TORRE DE AGUA": {
+    "asociaciones": [
+      {
+        "pista": "tanque elevado",
+        "pct": 85
+      },
+      {
+        "pista": "tinaco",
+        "pct": 85
+      },
+      {
+        "pista": "depósito",
+        "pct": 80
+      },
+      {
+        "pista": "cisterna",
+        "pct": 65
+      },
+      {
+        "pista": "elevado",
+        "pct": 65
+      },
+      {
+        "pista": "almacenamiento",
+        "pct": 65
+      },
+      {
+        "pista": "estructura",
+        "pct": 60
+      },
+      {
+        "pista": "presión",
+        "pct": 60
+      },
+      {
+        "pista": "pueblo",
+        "pct": 55
+      },
+      {
+        "pista": "escalera",
+        "pct": 55
+      },
+      {
+        "pista": "alto",
+        "pct": 55
+      },
+      {
+        "pista": "gravedad",
+        "pct": 55
+      },
+      {
+        "pista": "tuberías",
+        "pct": 55
+      },
+      {
+        "pista": "letras",
+        "pct": 50
+      },
+      {
+        "pista": "metal",
+        "pct": 50
+      },
+      {
+        "pista": "mantenimiento",
+        "pct": 45
+      },
+      {
+        "pista": "óxido",
+        "pct": 45
+      },
+      {
+        "pista": "película",
+        "pct": 40
+      }
+    ],
+    "bloqueadas": [
+      "torre",
+      "agua",
+      "water tower",
+      "tower",
+      "water"
+    ]
+  },
+  "MÁQUINA DEL TIEMPO": {
+    "asociaciones": [
+      {
+        "pista": "DeLorean",
+        "pct": 90
+      },
+      {
+        "pista": "Volver al Futuro",
+        "pct": 90
+      },
+      {
+        "pista": "viaje",
+        "pct": 80
+      },
+      {
+        "pista": "paradoja",
+        "pct": 75
+      },
+      {
+        "pista": "Wells",
+        "pct": 75
+      },
+      {
+        "pista": "viajero",
+        "pct": 70
+      },
+      {
+        "pista": "pasado",
+        "pct": 70
+      },
+      {
+        "pista": "futuro",
+        "pct": 70
+      },
+      {
+        "pista": "bucle",
+        "pct": 60
+      },
+      {
+        "pista": "abuelo",
+        "pct": 60
+      },
+      {
+        "pista": "ciencia ficción",
+        "pct": 60
+      },
+      {
+        "pista": "reloj",
+        "pct": 55
+      },
+      {
+        "pista": "mariposa",
+        "pct": 55
+      },
+      {
+        "pista": "dinosaurios",
+        "pct": 55
+      },
+      {
+        "pista": "velocidad de la luz",
+        "pct": 55
+      },
+      {
+        "pista": "yo del pasado",
+        "pct": 55
+      },
+      {
+        "pista": "medieval",
+        "pct": 50
+      },
+      {
+        "pista": "destino",
+        "pct": 50
+      },
+      {
+        "pista": "película",
+        "pct": 50
+      },
+      {
+        "pista": "libro",
+        "pct": 45
+      },
+      {
+        "pista": "imposible",
+        "pct": 45
+      }
+    ],
+    "bloqueadas": [
+      "máquina",
+      "tiempo",
+      "time machine",
+      "time",
+      "machine",
+      "viaje en el tiempo"
+    ]
+  },
+  "PERRO": {
+    "asociaciones": [
+      {
+        "pista": "can",
+        "pct": 85
+      },
+      {
+        "pista": "lomito",
+        "pct": 85
+      },
+      {
+        "pista": "cachorro",
+        "pct": 80
+      },
+      {
+        "pista": "ladrar",
+        "pct": 80
+      },
+      {
+        "pista": "mascota",
+        "pct": 75
+      },
+      {
+        "pista": "mejor amigo",
+        "pct": 75
+      },
+      {
+        "pista": "hueso",
+        "pct": 70
+      },
+      {
+        "pista": "Firulais",
+        "pct": 70
+      },
+      {
+        "pista": "Hachiko",
+        "pct": 70
+      },
+      {
+        "pista": "correa",
+        "pct": 65
+      },
+      {
+        "pista": "fiel",
+        "pct": 65
+      },
+      {
+        "pista": "Laika",
+        "pct": 65
+      },
+      {
+        "pista": "croquetas",
+        "pct": 65
+      },
+      {
+        "pista": "cola",
+        "pct": 65
+      },
+      {
+        "pista": "olfato",
+        "pct": 60
+      },
+      {
+        "pista": "gato",
+        "pct": 55
+      },
+      {
+        "pista": "raza",
+        "pct": 55
+      },
+      {
+        "pista": "veterinario",
+        "pct": 55
+      },
+      {
+        "pista": "peludo",
+        "pct": 55
+      },
+      {
+        "pista": "parque",
+        "pct": 50
+      },
+      {
+        "pista": "pulgas",
+        "pct": 50
+      },
+      {
+        "pista": "casa",
+        "pct": 45
+      },
+      {
+        "pista": "niño",
+        "pct": 45
+      },
+      {
+        "pista": "calle",
+        "pct": 45
+      }
+    ],
+    "bloqueadas": [
+      "dog"
+    ]
+  },
+  "LUNA": {
+    "asociaciones": [
+      {
+        "pista": "satélite",
+        "pct": 85
+      },
+      {
+        "pista": "creciente",
+        "pct": 80
+      },
+      {
+        "pista": "menguante",
+        "pct": 80
+      },
+      {
+        "pista": "Armstrong",
+        "pct": 80
+      },
+      {
+        "pista": "eclipse",
+        "pct": 75
+      },
+      {
+        "pista": "Apolo",
+        "pct": 75
+      },
+      {
+        "pista": "llena",
+        "pct": 70
+      },
+      {
+        "pista": "marea",
+        "pct": 70
+      },
+      {
+        "pista": "noche",
+        "pct": 65
+      },
+      {
+        "pista": "lobo",
+        "pct": 60
+      },
+      {
+        "pista": "conejo",
+        "pct": 60
+      },
+      {
+        "pista": "cielo",
+        "pct": 55
+      },
+      {
+        "pista": "estrellas",
+        "pct": 55
+      },
+      {
+        "pista": "plata",
+        "pct": 55
+      },
+      {
+        "pista": "mes",
+        "pct": 55
+      },
+      {
+        "pista": "queso",
+        "pct": 55
+      },
+      {
+        "pista": "romántico",
+        "pct": 50
+      },
+      {
+        "pista": "redonda",
+        "pct": 50
+      },
+      {
+        "pista": "sueño",
+        "pct": 50
+      },
+      {
+        "pista": "calendario",
+        "pct": 50
+      },
+      {
+        "pista": "insomnio",
+        "pct": 45
+      },
+      {
+        "pista": "lejos",
+        "pct": 45
+      },
+      {
+        "pista": "oscuro",
+        "pct": 40
+      }
+    ],
+    "bloqueadas": [
+      "moon"
+    ]
+  },
+  "ESPEJO": {
+    "asociaciones": [
+      {
+        "pista": "reflejo",
+        "pct": 85
+      },
+      {
+        "pista": "retrovisor",
+        "pct": 80
+      },
+      {
+        "pista": "Blancanieves",
+        "pct": 80
+      },
+      {
+        "pista": "mirarse",
+        "pct": 75
+      },
+      {
+        "pista": "azogue",
+        "pct": 75
+      },
+      {
+        "pista": "cristal",
+        "pct": 70
+      },
+      {
+        "pista": "Narciso",
+        "pct": 70
+      },
+      {
+        "pista": "Alicia",
+        "pct": 65
+      },
+      {
+        "pista": "baño",
+        "pct": 60
+      },
+      {
+        "pista": "roto",
+        "pct": 60
+      },
+      {
+        "pista": "vanidad",
+        "pct": 60
+      },
+      {
+        "pista": "aumento",
+        "pct": 55
+      },
+      {
+        "pista": "doble",
+        "pct": 55
+      },
+      {
+        "pista": "marco",
+        "pct": 55
+      },
+      {
+        "pista": "verdad",
+        "pct": 50
+      },
+      {
+        "pista": "pared",
+        "pct": 45
+      },
+      {
+        "pista": "luz",
+        "pct": 45
+      },
+      {
+        "pista": "miedo",
+        "pct": 45
+      },
+      {
+        "pista": "cuarto",
+        "pct": 40
+      }
+    ],
+    "bloqueadas": [
+      "mirror"
+    ]
+  },
+  "GUITARRA": {
+    "asociaciones": [
+      {
+        "pista": "cuerdas",
+        "pct": 80
+      },
+      {
+        "pista": "acústica",
+        "pct": 80
+      },
+      {
+        "pista": "eléctrica",
+        "pct": 80
+      },
+      {
+        "pista": "rasguear",
+        "pct": 75
+      },
+      {
+        "pista": "acordes",
+        "pct": 75
+      },
+      {
+        "pista": "Hendrix",
+        "pct": 75
+      },
+      {
+        "pista": "instrumento",
+        "pct": 70
+      },
+      {
+        "pista": "mástil",
+        "pct": 70
+      },
+      {
+        "pista": "serenata",
+        "pct": 70
+      },
+      {
+        "pista": "mariachi",
+        "pct": 65
+      },
+      {
+        "pista": "púa",
+        "pct": 65
+      },
+      {
+        "pista": "flamenco",
+        "pct": 65
+      },
+      {
+        "pista": "rock",
+        "pct": 60
+      },
+      {
+        "pista": "amplificador",
+        "pct": 60
+      },
+      {
+        "pista": "música",
+        "pct": 55
+      },
+      {
+        "pista": "fogata",
+        "pct": 55
+      },
+      {
+        "pista": "canción",
+        "pct": 55
+      },
+      {
+        "pista": "guitarra de aire",
+        "pct": 55
+      },
+      {
+        "pista": "dedos",
+        "pct": 50
+      },
+      {
+        "pista": "madera",
+        "pct": 50
+      },
+      {
+        "pista": "fiesta",
+        "pct": 45
+      },
+      {
+        "pista": "manos",
+        "pct": 45
+      }
+    ],
+    "bloqueadas": [
+      "guitar"
+    ]
+  },
+  "CASTILLO": {
+    "asociaciones": [
+      {
+        "pista": "fortaleza",
+        "pct": 85
+      },
+      {
+        "pista": "Disney",
+        "pct": 75
+      },
+      {
+        "pista": "torreones",
+        "pct": 75
+      },
+      {
+        "pista": "muralla",
+        "pct": 75
+      },
+      {
+        "pista": "foso",
+        "pct": 75
+      },
+      {
+        "pista": "medieval",
+        "pct": 75
+      },
+      {
+        "pista": "puente levadizo",
+        "pct": 70
+      },
+      {
+        "pista": "almenas",
+        "pct": 70
+      },
+      {
+        "pista": "Hogwarts",
+        "pct": 70
+      },
+      {
+        "pista": "rey",
+        "pct": 70
+      },
+      {
+        "pista": "princesa",
+        "pct": 65
+      },
+      {
+        "pista": "caballero",
+        "pct": 65
+      },
+      {
+        "pista": "arena",
+        "pct": 60
+      },
+      {
+        "pista": "dragón",
+        "pct": 60
+      },
+      {
+        "pista": "piedra",
+        "pct": 55
+      },
+      {
+        "pista": "Europa",
+        "pct": 55
+      },
+      {
+        "pista": "cuento",
+        "pct": 55
+      },
+      {
+        "pista": "naipes",
+        "pct": 55
+      },
+      {
+        "pista": "fantasma",
+        "pct": 50
+      },
+      {
+        "pista": "ajedrez",
+        "pct": 50
+      },
+      {
+        "pista": "viejo",
+        "pct": 50
+      },
+      {
+        "pista": "colina",
+        "pct": 45
+      },
+      {
+        "pista": "grande",
+        "pct": 45
+      }
+    ],
+    "bloqueadas": [
+      "castle"
+    ]
+  },
+  "NIEVE": {
+    "asociaciones": [
+      {
+        "pista": "hielo",
+        "pct": 80
+      },
+      {
+        "pista": "copos",
+        "pct": 80
+      },
+      {
+        "pista": "muñeco",
+        "pct": 75
+      },
+      {
+        "pista": "invierno",
+        "pct": 70
+      },
+      {
+        "pista": "garrafa",
+        "pct": 70
+      },
+      {
+        "pista": "esquí",
+        "pct": 65
+      },
+      {
+        "pista": "frío",
+        "pct": 65
+      },
+      {
+        "pista": "Elsa",
+        "pct": 65
+      },
+      {
+        "pista": "derretir",
+        "pct": 60
+      },
+      {
+        "pista": "blanco",
+        "pct": 60
+      },
+      {
+        "pista": "limón",
+        "pct": 60
+      },
+      {
+        "pista": "trineo",
+        "pct": 60
+      },
+      {
+        "pista": "Navidad",
+        "pct": 60
+      },
+      {
+        "pista": "agua",
+        "pct": 55
+      },
+      {
+        "pista": "raspado",
+        "pct": 55
+      },
+      {
+        "pista": "montaña",
+        "pct": 55
+      },
+      {
+        "pista": "guantes",
+        "pct": 50
+      },
+      {
+        "pista": "suave",
+        "pct": 50
+      },
+      {
+        "pista": "lluvia",
+        "pct": 50
+      },
+      {
+        "pista": "Canadá",
+        "pct": 55
+      },
+      {
+        "pista": "suelo",
+        "pct": 45
+      },
+      {
+        "pista": "silencio",
+        "pct": 45
+      },
+      {
+        "pista": "cuento",
+        "pct": 45
+      },
+      {
+        "pista": "primavera",
+        "pct": 40
+      }
+    ],
+    "bloqueadas": [
+      "snow",
+      "muñeco de nieve"
+    ]
+  },
+  "BIBLIOTECA": {
+    "asociaciones": [
+      {
+        "pista": "libros",
+        "pct": 80
+      },
+      {
+        "pista": "bibliotecario",
+        "pct": 80
+      },
+      {
+        "pista": "librero",
+        "pct": 75
+      },
+      {
+        "pista": "estantes",
+        "pct": 70
+      },
+      {
+        "pista": "lectura",
+        "pct": 70
+      },
+      {
+        "pista": "Borges",
+        "pct": 70
+      },
+      {
+        "pista": "Alejandría",
+        "pct": 70
+      },
+      {
+        "pista": "silencio",
+        "pct": 65
+      },
+      {
+        "pista": "préstamo",
+        "pct": 65
+      },
+      {
+        "pista": "enciclopedia",
+        "pct": 60
+      },
+      {
+        "pista": "estudiar",
+        "pct": 60
+      },
+      {
+        "pista": "universidad",
+        "pct": 55
+      },
+      {
+        "pista": "olor a libros",
+        "pct": 55
+      },
+      {
+        "pista": "cuentos",
+        "pct": 55
+      },
+      {
+        "pista": "librería",
+        "pct": 55
+      },
+      {
+        "pista": "escuela",
+        "pct": 50
+      },
+      {
+        "pista": "tarjeta",
+        "pct": 50
+      },
+      {
+        "pista": "computadora",
+        "pct": 45
+      },
+      {
+        "pista": "polvo",
+        "pct": 45
+      },
+      {
+        "pista": "mesa",
+        "pct": 45
+      },
+      {
+        "pista": "edificio",
+        "pct": 40
+      },
+      {
+        "pista": "sillas",
+        "pct": 40
+      }
+    ],
+    "bloqueadas": [
+      "library"
+    ]
+  },
+  "TREN": {
+    "asociaciones": [
+      {
+        "pista": "ferrocarril",
+        "pct": 85
+      },
+      {
+        "pista": "locomotora",
+        "pct": 85
+      },
+      {
+        "pista": "vías",
+        "pct": 80
+      },
+      {
+        "pista": "estación",
+        "pct": 75
+      },
+      {
+        "pista": "vagones",
+        "pct": 75
+      },
+      {
+        "pista": "maquinista",
+        "pct": 75
+      },
+      {
+        "pista": "silbato",
+        "pct": 65
+      },
+      {
+        "pista": "metro",
+        "pct": 65
+      },
+      {
+        "pista": "Hogwarts Express",
+        "pct": 65
+      },
+      {
+        "pista": "boleto",
+        "pct": 60
+      },
+      {
+        "pista": "vapor",
+        "pct": 60
+      },
+      {
+        "pista": "Thomas",
+        "pct": 60
+      },
+      {
+        "pista": "viaje",
+        "pct": 55
+      },
+      {
+        "pista": "pasajeros",
+        "pct": 55
+      },
+      {
+        "pista": "carga",
+        "pct": 55
+      },
+      {
+        "pista": "Revolución",
+        "pct": 55
+      },
+      {
+        "pista": "retraso",
+        "pct": 50
+      },
+      {
+        "pista": "túnel",
+        "pct": 50
+      },
+      {
+        "pista": "despedida",
+        "pct": 50
+      },
+      {
+        "pista": "largo",
+        "pct": 50
+      },
+      {
+        "pista": "ruido",
+        "pct": 45
+      },
+      {
+        "pista": "puente",
+        "pct": 45
+      },
+      {
+        "pista": "ventana",
+        "pct": 45
+      },
+      {
+        "pista": "hierro",
+        "pct": 50
+      },
+      {
+        "pista": "noche",
+        "pct": 45
+      }
+    ],
+    "bloqueadas": [
+      "train"
+    ]
+  },
+  "ISLA": {
+    "asociaciones": [
+      {
+        "pista": "desierta",
+        "pct": 75
+      },
+      {
+        "pista": "náufrago",
+        "pct": 75
+      },
+      {
+        "pista": "rodeada",
+        "pct": 70
+      },
+      {
+        "pista": "Hawai",
+        "pct": 70
+      },
+      {
+        "pista": "Crusoe",
+        "pct": 70
+      },
+      {
+        "pista": "palmeras",
+        "pct": 65
+      },
+      {
+        "pista": "Cuba",
+        "pct": 65
+      },
+      {
+        "pista": "mar",
+        "pct": 65
+      },
+      {
+        "pista": "océano",
+        "pct": 60
+      },
+      {
+        "pista": "playa",
+        "pct": 60
+      },
+      {
+        "pista": "tesoro",
+        "pct": 60
+      },
+      {
+        "pista": "Gilligan",
+        "pct": 60
+      },
+      {
+        "pista": "Lost",
+        "pct": 60
+      },
+      {
+        "pista": "Caribe",
+        "pct": 60
+      },
+      {
+        "pista": "arena",
+        "pct": 55
+      },
+      {
+        "pista": "piratas",
+        "pct": 55
+      },
+      {
+        "pista": "agua",
+        "pct": 55
+      },
+      {
+        "pista": "barco",
+        "pct": 50
+      },
+      {
+        "pista": "mapa",
+        "pct": 50
+      },
+      {
+        "pista": "vacaciones",
+        "pct": 50
+      },
+      {
+        "pista": "volcán",
+        "pct": 50
+      },
+      {
+        "pista": "sola",
+        "pct": 50
+      },
+      {
+        "pista": "sol",
+        "pct": 45
+      },
+      {
+        "pista": "lejos",
+        "pct": 45
+      },
+      {
+        "pista": "peces",
+        "pct": 40
+      }
+    ],
+    "bloqueadas": [
+      "island"
+    ]
+  },
+  "DRAGÓN": {
+    "asociaciones": [
+      {
+        "pista": "Smaug",
+        "pct": 85
+      },
+      {
+        "pista": "Drogon",
+        "pct": 80
+      },
+      {
+        "pista": "Komodo",
+        "pct": 75
+      },
+      {
+        "pista": "fuego",
+        "pct": 75
+      },
+      {
+        "pista": "escamas",
+        "pct": 75
+      },
+      {
+        "pista": "alas",
+        "pct": 70
+      },
+      {
+        "pista": "Shenlong",
+        "pct": 70
+      },
+      {
+        "pista": "tesoro",
+        "pct": 65
+      },
+      {
+        "pista": "vuela",
+        "pct": 65
+      },
+      {
+        "pista": "medieval",
+        "pct": 65
+      },
+      {
+        "pista": "Mushu",
+        "pct": 65
+      },
+      {
+        "pista": "Falkor",
+        "pct": 65
+      },
+      {
+        "pista": "chino",
+        "pct": 65
+      },
+      {
+        "pista": "lagarto",
+        "pct": 60
+      },
+      {
+        "pista": "caballero",
+        "pct": 60
+      },
+      {
+        "pista": "cuento",
+        "pct": 55
+      },
+      {
+        "pista": "humo",
+        "pct": 55
+      },
+      {
+        "pista": "rugido",
+        "pct": 55
+      },
+      {
+        "pista": "princesa",
+        "pct": 50
+      },
+      {
+        "pista": "huevo",
+        "pct": 50
+      },
+      {
+        "pista": "dientes",
+        "pct": 50
+      },
+      {
+        "pista": "cola",
+        "pct": 50
+      },
+      {
+        "pista": "grande",
+        "pct": 50
+      },
+      {
+        "pista": "miedo",
+        "pct": 45
+      },
+      {
+        "pista": "verde",
+        "pct": 45
+      }
+    ],
+    "bloqueadas": [
+      "dragon"
+    ]
+  },
+  "CAFÉ": {
+    "asociaciones": [
+      {
+        "pista": "espresso",
+        "pct": 85
+      },
+      {
+        "pista": "cafeína",
+        "pct": 85
+      },
+      {
+        "pista": "americano",
+        "pct": 80
+      },
+      {
+        "pista": "café de olla",
+        "pct": 80
+      },
+      {
+        "pista": "cafetera",
+        "pct": 80
+      },
+      {
+        "pista": "barista",
+        "pct": 75
+      },
+      {
+        "pista": "grano",
+        "pct": 75
+      },
+      {
+        "pista": "taza",
+        "pct": 70
+      },
+      {
+        "pista": "olla",
+        "pct": 65
+      },
+      {
+        "pista": "marrón",
+        "pct": 65
+      },
+      {
+        "pista": "Veracruz",
+        "pct": 60
+      },
+      {
+        "pista": "Chiapas",
+        "pct": 60
+      },
+      {
+        "pista": "mañana",
+        "pct": 60
+      },
+      {
+        "pista": "Starbucks",
+        "pct": 60
+      },
+      {
+        "pista": "leche",
+        "pct": 55
+      },
+      {
+        "pista": "insomnio",
+        "pct": 55
+      },
+      {
+        "pista": "amargo",
+        "pct": 55
+      },
+      {
+        "pista": "cosecha",
+        "pct": 55
+      },
+      {
+        "pista": "pan",
+        "pct": 50
+      },
+      {
+        "pista": "ojos",
+        "pct": 50
+      },
+      {
+        "pista": "caliente",
+        "pct": 50
+      },
+      {
+        "pista": "azúcar",
+        "pct": 50
+      },
+      {
+        "pista": "oficina",
+        "pct": 45
+      },
+      {
+        "pista": "negro",
+        "pct": 50
+      }
+    ],
+    "bloqueadas": [
+      "coffee"
+    ]
+  },
+  "RELOJ": {
+    "asociaciones": [
+      {
+        "pista": "despertador",
+        "pct": 85
+      },
+      {
+        "pista": "manecillas",
+        "pct": 80
+      },
+      {
+        "pista": "hora",
+        "pct": 80
+      },
+      {
+        "pista": "tic tac",
+        "pct": 80
+      },
+      {
+        "pista": "pulsera",
+        "pct": 75
+      },
+      {
+        "pista": "tiempo",
+        "pct": 70
+      },
+      {
+        "pista": "cucú",
+        "pct": 70
+      },
+      {
+        "pista": "muñeca",
+        "pct": 65
+      },
+      {
+        "pista": "suizo",
+        "pct": 65
+      },
+      {
+        "pista": "Dalí",
+        "pct": 65
+      },
+      {
+        "pista": "conejo blanco",
+        "pct": 65
+      },
+      {
+        "pista": "puntual",
+        "pct": 60
+      },
+      {
+        "pista": "bolsillo",
+        "pct": 60
+      },
+      {
+        "pista": "pared",
+        "pct": 55
+      },
+      {
+        "pista": "arena",
+        "pct": 55
+      },
+      {
+        "pista": "pila",
+        "pct": 50
+      },
+      {
+        "pista": "números",
+        "pct": 50
+      },
+      {
+        "pista": "tarde",
+        "pct": 50
+      },
+      {
+        "pista": "sol",
+        "pct": 50
+      },
+      {
+        "pista": "redondo",
+        "pct": 45
+      },
+      {
+        "pista": "regalo",
+        "pct": 40
+      }
+    ],
+    "bloqueadas": [
+      "clock",
+      "watch",
+      "reloj de pulsera / de arena / de sol"
+    ]
+  },
+  "DESIERTO": {
+    "asociaciones": [
+      {
+        "pista": "Sahara",
+        "pct": 90
+      },
+      {
+        "pista": "dunas",
+        "pct": 80
+      },
+      {
+        "pista": "Atacama",
+        "pct": 80
+      },
+      {
+        "pista": "arena",
+        "pct": 75
+      },
+      {
+        "pista": "seco",
+        "pct": 75
+      },
+      {
+        "pista": "oasis",
+        "pct": 75
+      },
+      {
+        "pista": "espejismo",
+        "pct": 75
+      },
+      {
+        "pista": "cactus",
+        "pct": 70
+      },
+      {
+        "pista": "camello",
+        "pct": 70
+      },
+      {
+        "pista": "Sonora",
+        "pct": 70
+      },
+      {
+        "pista": "Dune",
+        "pct": 70
+      },
+      {
+        "pista": "calor",
+        "pct": 65
+      },
+      {
+        "pista": "sed",
+        "pct": 65
+      },
+      {
+        "pista": "sol",
+        "pct": 55
+      },
+      {
+        "pista": "vacío",
+        "pct": 55
+      },
+      {
+        "pista": "Mad Max",
+        "pct": 55
+      },
+      {
+        "pista": "polvo",
+        "pct": 50
+      },
+      {
+        "pista": "silencio",
+        "pct": 50
+      },
+      {
+        "pista": "huesos",
+        "pct": 50
+      },
+      {
+        "pista": "noche fría",
+        "pct": 50
+      },
+      {
+        "pista": "viento",
+        "pct": 50
+      },
+      {
+        "pista": "amarillo",
+        "pct": 45
+      },
+      {
+        "pista": "muerte",
+        "pct": 45
+      },
+      {
+        "pista": "grande",
+        "pct": 45
+      },
+      {
+        "pista": "estrellas",
+        "pct": 45
+      },
+      {
+        "pista": "lejos",
+        "pct": 45
+      }
+    ],
+    "bloqueadas": [
+      "desert"
+    ]
+  },
+  "PAYASO": {
+    "asociaciones": [
+      {
+        "pista": "nariz roja",
+        "pct": 85
+      },
+      {
+        "pista": "Pennywise",
+        "pct": 85
+      },
+      {
+        "pista": "circo",
+        "pct": 75
+      },
+      {
+        "pista": "peluca",
+        "pct": 70
+      },
+      {
+        "pista": "zapatos grandes",
+        "pct": 70
+      },
+      {
+        "pista": "Guasón",
+        "pct": 70
+      },
+      {
+        "pista": "Cepillín",
+        "pct": 70
+      },
+      {
+        "pista": "maquillaje",
+        "pct": 65
+      },
+      {
+        "pista": "Ronald",
+        "pct": 65
+      },
+      {
+        "pista": "globos",
+        "pct": 60
+      },
+      {
+        "pista": "risa",
+        "pct": 60
+      },
+      {
+        "pista": "Platanito",
+        "pct": 60
+      },
+      {
+        "pista": "Brozo",
+        "pct": 55
+      },
+      {
+        "pista": "miedo",
+        "pct": 55
+      },
+      {
+        "pista": "cumpleaños",
+        "pct": 55
+      },
+      {
+        "pista": "fiesta",
+        "pct": 50
+      },
+      {
+        "pista": "niños",
+        "pct": 50
+      },
+      {
+        "pista": "triste",
+        "pct": 50
+      },
+      {
+        "pista": "lágrimas",
+        "pct": 45
+      },
+      {
+        "pista": "colores",
+        "pct": 45
+      },
+      {
+        "pista": "coche",
+        "pct": 40
+      }
+    ],
+    "bloqueadas": [
+      "clown"
+    ]
+  },
+  "HOSPITAL": {
+    "asociaciones": [
+      {
+        "pista": "urgencias",
+        "pct": 80
+      },
+      {
+        "pista": "quirófano",
+        "pct": 80
+      },
+      {
+        "pista": "médico",
+        "pct": 80
+      },
+      {
+        "pista": "ambulancia",
+        "pct": 75
+      },
+      {
+        "pista": "doctor",
+        "pct": 75
+      },
+      {
+        "pista": "enfermera",
+        "pct": 75
+      },
+      {
+        "pista": "paciente",
+        "pct": 75
+      },
+      {
+        "pista": "medicina",
+        "pct": 65
+      },
+      {
+        "pista": "enfermo",
+        "pct": 65
+      },
+      {
+        "pista": "bata",
+        "pct": 65
+      },
+      {
+        "pista": "IMSS",
+        "pct": 60
+      },
+      {
+        "pista": "Grey's Anatomy",
+        "pct": 60
+      },
+      {
+        "pista": "Dr. House",
+        "pct": 60
+      },
+      {
+        "pista": "cama",
+        "pct": 55
+      },
+      {
+        "pista": "salud",
+        "pct": 55
+      },
+      {
+        "pista": "nacimiento",
+        "pct": 55
+      },
+      {
+        "pista": "dolor",
+        "pct": 50
+      },
+      {
+        "pista": "espera",
+        "pct": 50
+      },
+      {
+        "pista": "pasillos",
+        "pct": 50
+      },
+      {
+        "pista": "visitas",
+        "pct": 50
+      },
+      {
+        "pista": "olor",
+        "pct": 45
+      },
+      {
+        "pista": "muerte",
+        "pct": 45
+      },
+      {
+        "pista": "blanco",
+        "pct": 45
+      },
+      {
+        "pista": "silencio",
+        "pct": 45
+      },
+      {
+        "pista": "edificio",
+        "pct": 40
+      },
+      {
+        "pista": "elevador",
+        "pct": 40
+      },
+      {
+        "pista": "noche",
+        "pct": 40
+      }
+    ],
+    "bloqueadas": [
+      "hospital"
+    ]
+  },
+  "CHOCOLATE": {
+    "asociaciones": [
+      {
+        "pista": "cacao",
+        "pct": 90
+      },
+      {
+        "pista": "Abuelita",
+        "pct": 75
+      },
+      {
+        "pista": "Willy Wonka",
+        "pct": 75
+      },
+      {
+        "pista": "mole",
+        "pct": 65
+      },
+      {
+        "pista": "Oaxaca",
+        "pct": 65
+      },
+      {
+        "pista": "tableta",
+        "pct": 65
+      },
+      {
+        "pista": "bombones",
+        "pct": 65
+      },
+      {
+        "pista": "dulce",
+        "pct": 60
+      },
+      {
+        "pista": "amargo",
+        "pct": 60
+      },
+      {
+        "pista": "Suiza",
+        "pct": 55
+      },
+      {
+        "pista": "leche",
+        "pct": 55
+      },
+      {
+        "pista": "caliente",
+        "pct": 55
+      },
+      {
+        "pista": "marrón",
+        "pct": 55
+      },
+      {
+        "pista": "derretir",
+        "pct": 55
+      },
+      {
+        "pista": "pastel",
+        "pct": 55
+      },
+      {
+        "pista": "helado",
+        "pct": 50
+      },
+      {
+        "pista": "San Valentín",
+        "pct": 50
+      },
+      {
+        "pista": "antojo",
+        "pct": 50
+      },
+      {
+        "pista": "energía",
+        "pct": 45
+      },
+      {
+        "pista": "regalo",
+        "pct": 45
+      },
+      {
+        "pista": "felicidad",
+        "pct": 45
+      },
+      {
+        "pista": "niños",
+        "pct": 40
+      },
+      {
+        "pista": "manos",
+        "pct": 40
+      }
+    ],
+    "bloqueadas": [
+      "chocolate"
+    ]
+  },
+  "FARO": {
+    "asociaciones": [
+      {
+        "pista": "farero",
+        "pct": 75
+      },
+      {
+        "pista": "luz",
+        "pct": 70
+      },
+      {
+        "pista": "costa",
+        "pct": 70
+      },
+      {
+        "pista": "giratorio",
+        "pct": 65
+      },
+      {
+        "pista": "señal",
+        "pct": 65
+      },
+      {
+        "pista": "guía",
+        "pct": 65
+      },
+      {
+        "pista": "barcos",
+        "pct": 65
+      },
+      {
+        "pista": "torre",
+        "pct": 65
+      },
+      {
+        "pista": "vigía",
+        "pct": 60
+      },
+      {
+        "pista": "puerto",
+        "pct": 55
+      },
+      {
+        "pista": "Woolf",
+        "pct": 55
+      },
+      {
+        "pista": "franjas",
+        "pct": 55
+      },
+      {
+        "pista": "mar",
+        "pct": 55
+      },
+      {
+        "pista": "noche",
+        "pct": 55
+      },
+      {
+        "pista": "rocas",
+        "pct": 55
+      },
+      {
+        "pista": "tormenta",
+        "pct": 50
+      },
+      {
+        "pista": "isla",
+        "pct": 50
+      },
+      {
+        "pista": "solitario",
+        "pct": 50
+      },
+      {
+        "pista": "escaleras",
+        "pct": 50
+      },
+      {
+        "pista": "alto",
+        "pct": 50
+      },
+      {
+        "pista": "gaviotas",
+        "pct": 45
+      },
+      {
+        "pista": "peligro",
+        "pct": 50
+      },
+      {
+        "pista": "amanecer",
+        "pct": 40
+      },
+      {
+        "pista": "fotografía",
+        "pct": 40
+      }
+    ],
+    "bloqueadas": [
+      "lighthouse"
+    ]
+  }
+}
